@@ -1,0 +1,26 @@
+/* Embercreek page shell: one centred 16:9 canvas, warm dusk backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: radial-gradient(120% 90% at 50% 0%, #2b1d3a 0%, #171126 55%, #0c0918 100%);
+  color: #f3e7cf;
+  font-family: Georgia, "Times New Roman", serif;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+}
+#stage { width: min(1280px, 100%); }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 2px rgba(255, 178, 92, 0.35);
+  background: #1b2b4a;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback { text-align: center; font-size: 14px; opacity: 0.75; margin: 10px 4px 0; }
